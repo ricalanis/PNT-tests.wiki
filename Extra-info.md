@@ -3,7 +3,7 @@
 Este paso escribe en un log de los resultados de la prueba realizada
 (Idealmente un google spreadsheets publico) De la forma:
 
-fecha_prueba, sujeto_o_prueba_realizada , exito
+fecha_prueba, codigo_sujeto_o_prueba_realizada , exito
 
 Para las pruebas binarias:
 - Si la prueba falla, exito = 0
