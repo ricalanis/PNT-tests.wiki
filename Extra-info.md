@@ -16,7 +16,15 @@ exito se llena:
 - Si se queda la prueba el proceso de búsqueda, exito = 1,
 - Si se encuentra el registro del folio en el sistema al final, exito = 2
 
-Vale la pena recordar que el flujo que usaremos para llenar el formulario es:
+Vale la pena recordar que el flujo minimo para realizar una solicitud es el siguiente:
 - Llenar los apellidos (Comunidad y comunidad respectivamente)
+- Encontrar la lista de Estados
+- Elegir un estado
 - Encontrar la lista de sujetos obligados
-- 
+- Elegir un sujeto obligado
+- Marcar Checkbox de reconocer que se entregan datos 
+- Mandar solicitud
+- Aceptar el dialogo que entrega, si no se recibe: marcar como 0 el éxito. 
+- Ir al buscador de propias solicitudes
+- ingresar folio en el formulario
+- iterar en los sistemas de información hasta encontrar folio: Si no se encuentra, marcar como 1 el éxito; Si sí, marcar como 2.
